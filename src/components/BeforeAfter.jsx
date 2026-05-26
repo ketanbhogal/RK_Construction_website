@@ -12,8 +12,8 @@ const BeforeAfter = () => {
     {
       title: "Shet Tale (Farm Pond) Project",
       location: "Arangaon Site",
-      before: "../src/assets/img6.png", // Dry plain agricultural land
-      after: "../src/assets/img5.jpeg",  // Fully excavated flat farm pond
+      before: "https://i.ytimg.com/vi/8ws7HIMQhgo/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG-B4AC0AWKAgwIABABGHIgWyhAMA8=&rs=AOn4CLDRJyCdhiTF9Y5UmXbOK3RdsQharA", // Dry plain agricultural land
+      after: "https://i.ytimg.com/vi/_8gfdP8ZzjM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgVChNMA8=&rs=AOn4CLDJw4mby5yd63ZdpBndO9BrdrjOnA",  // Fully excavated flat farm pond
       beforeLabel: "Before Excavation",
       afterLabel: "Completed Pond"
     }
